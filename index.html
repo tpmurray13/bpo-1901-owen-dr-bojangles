@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1901 Owen Dr (Bojangles) — Broker Price Opinion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+      --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem; --space-16: 4rem;
+      --color-bg:#ffffff; --color-surface:#ffffff; --color-surface-2:#eaf2ed; --color-border:#e1ded6; --color-text:#333333; --color-text-muted:#6b6f6c;
+      --color-primary:#17613c; --color-primary-2:#d9ebe1; --color-band:#a3701f; --color-band-soft:#f2e6d3;
+      --radius-md:.5rem; --radius-lg:.9rem; --radius-xl:1.2rem;
+      --shadow-sm:0 1px 2px rgba(0,0,0,.06); --shadow-md:0 8px 24px rgba(0,0,0,.08);
+      --font-display:'Outfit', system-ui, sans-serif; --font-body:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth} body{font-family:var(--font-body);font-size:var(--text-base);color:var(--color-text);background:var(--color-bg);line-height:1.6}
+    a{color:var(--color-primary)} .container{max-width:1100px;margin:0 auto;padding:0 var(--space-4)}
+    .topbar{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:2px solid var(--color-primary);z-index:20}
+    .topbar-inner{display:flex;justify-content:space-between;align-items:center;padding:var(--space-3) 0;flex-wrap:wrap;gap:var(--space-2)}
+    .logo{display:flex;gap:var(--space-3);align-items:center;font-weight:600}
+    .logo img{height:42px;width:auto;display:block}
+    .hero{padding:var(--space-16) 0 var(--space-12)}
+    .eyebrow{font-size:var(--text-sm);letter-spacing:.12em;text-transform:uppercase;color:var(--color-text-muted);margin-bottom:var(--space-3)}
+    h1,h2,h3{font-family:var(--font-display);line-height:1.08;font-weight:700;color:var(--color-primary)}
+    h1{font-size:var(--text-2xl);max-width:18ch;margin-bottom:var(--space-4)} h2{font-size:var(--text-xl);margin-bottom:var(--space-5)} h3{font-size:var(--text-lg);margin-bottom:var(--space-3)}
+    .lede{max-width:68ch;color:var(--color-text-muted)}
+    .grid{display:grid;grid-template-columns:1.3fr .9fr;gap:var(--space-8);align-items:start}
+    .card{background:var(--color-surface);border:1px solid rgba(31,35,32,.12);border-radius:var(--radius-xl);padding:var(--space-6);box-shadow:var(--shadow-sm)}
+    .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4);margin-top:var(--space-8)}
+    .stat{background:var(--color-surface-2);border-radius:var(--radius-lg);padding:var(--space-4)} .stat-label{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-muted)} .stat-value{font-size:var(--text-lg);font-weight:700;margin-top:.2rem;color:var(--color-primary)}
+    section{padding:var(--space-10) 0}
+    section.alt{background:var(--color-surface-2)}
+    .table{width:100%;border-collapse:collapse;font-size:var(--text-sm)} .table th,.table td{padding:.85rem .6rem;border-bottom:1px solid rgba(31,35,32,.1);text-align:left;vertical-align:top} .table th{color:var(--color-text-muted);font-weight:600;white-space:nowrap}
+    .table-wrap{overflow-x:auto}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-8)}
+    .pill{display:inline-block;background:var(--color-primary-2);color:var(--color-primary);padding:.35rem .7rem;border-radius:999px;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+    .pill-band{display:inline-block;background:var(--color-band-soft);color:var(--color-band);padding:.35rem .7rem;border-radius:999px;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+    .pill-outline{display:inline-block;border:1px solid rgba(31,35,32,.18);color:var(--color-text-muted);padding:.3rem .65rem;border-radius:999px;font-size:var(--text-xs);font-weight:600;margin:.15rem .25rem .15rem 0}
+    .hero-photo{width:100%;border-radius:var(--radius-xl);box-shadow:var(--shadow-md);display:block;margin-bottom:var(--space-6);object-fit:cover;max-height:360px}
+    .terms-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4)}
+    .terms-grid .stat-value{color:var(--color-band)}
+    .status-card{border:1px dashed var(--color-band);background:var(--color-band-soft)}
+    .status-card h2{color:var(--color-band)}
+    .note{font-size:var(--text-sm);color:var(--color-text-muted);margin-top:var(--space-4)}
+    footer{padding:var(--space-10) 0;background:var(--color-primary);color:#ffffff;font-size:var(--text-sm)}
+    .footer-inner{display:flex;align-items:center;gap:var(--space-6);flex-wrap:wrap}
+    .footer-logo{height:36px;width:auto;filter:brightness(0) invert(1)}
+    .disclaimer{background:var(--color-surface-2);border-radius:var(--radius-lg);padding:var(--space-5);font-size:var(--text-sm);color:var(--color-text-muted);margin-top:var(--space-6)}
+    ul.checklist{list-style:none;margin-top:var(--space-3)}
+    ul.checklist li{padding:.3rem 0 .3rem 1.6rem;position:relative;font-size:var(--text-sm)}
+    ul.checklist li::before{content:'✓';position:absolute;left:0;color:var(--color-primary);font-weight:700}
+    ul.checklist.pending li::before{content:'○';color:var(--color-band)}
+    @media (max-width: 820px){.grid,.two-col,.terms-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+    .btn-print{display:inline-flex;align-items:center;gap:.5rem;background:var(--color-primary);color:#ffffff;border:none;padding:.55rem 1.1rem;border-radius:999px;font-family:var(--font-body);font-weight:600;font-size:var(--text-xs);letter-spacing:.02em;cursor:pointer;box-shadow:var(--shadow-sm);transition:background .15s ease}
+    .btn-print:hover{background:#0f4a2d}
+    .btn-print svg{width:15px;height:15px;fill:currentColor;flex:none}
+    .topbar-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+    @media print {
+      .no-print{display:none !important}
+      *{-webkit-print-color-adjust:exact;print-color-adjust:exact;color-adjust:exact}
+      html,body{font-size:10.5pt;line-height:1.45}
+      .topbar{position:static;backdrop-filter:none;box-shadow:none;border-bottom:2px solid var(--color-primary)}
+      .hero{padding:14pt 0 10pt}
+      section{padding:12pt 0}
+      .grid,.two-col,.terms-grid{grid-template-columns:1fr;gap:10pt}
+      .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8pt}
+      .hero-photo{max-height:170pt;box-shadow:none}
+      h1{font-size:20pt;margin-bottom:8pt}
+      h2{font-size:15pt;margin-bottom:8pt}
+      h3{font-size:12.5pt;margin-bottom:6pt}
+      .card{box-shadow:none;border:1px solid #d7d3c8;padding:10pt}
+      .stat,.status-card{page-break-inside:avoid}
+      table{font-size:9pt}
+      tr{page-break-inside:avoid}
+      .comps-table{table-layout:fixed;width:100%}
+      .comps-table th,.comps-table td{white-space:normal;word-wrap:normal;overflow-wrap:normal;font-size:7pt;line-height:1.35;padding:.3rem .2rem}
+      .comps-table th:nth-child(1),.comps-table td:nth-child(1){width:13%}
+      .comps-table th:nth-child(2),.comps-table td:nth-child(2){width:11%}
+      .comps-table th:nth-child(3),.comps-table td:nth-child(3){width:11.5%}
+      .comps-table th:nth-child(4),.comps-table td:nth-child(4){width:7%}
+      .comps-table th:nth-child(5),.comps-table td:nth-child(5){width:10%}
+      .comps-table th:nth-child(6),.comps-table td:nth-child(6){width:16%}
+      .comps-table th:nth-child(7),.comps-table td:nth-child(7){width:12%}
+      .comps-table th:nth-child(8),.comps-table td:nth-child(8){width:20%}
+      .comps-table .pill,.comps-table .pill-outline{display:block;width:max-content;margin-bottom:2pt}
+      .adj-table{table-layout:fixed;width:100%}
+      .adj-table th,.adj-table td{white-space:normal;word-wrap:break-word;overflow-wrap:break-word;font-size:7.3pt;line-height:1.35;padding:.3rem .2rem}
+      .adj-table th:nth-child(1),.adj-table td:nth-child(1){width:17%}
+      .adj-table th:nth-child(2),.adj-table td:nth-child(2){width:9%}
+      .adj-table th:nth-child(3),.adj-table td:nth-child(3){width:8%}
+      .adj-table th:nth-child(4),.adj-table td:nth-child(4){width:57%}
+      .adj-table th:nth-child(5),.adj-table td:nth-child(5){width:9%}
+      .table-wrap{overflow-x:visible}
+      h2,h3{page-break-after:avoid}
+      footer{background:var(--color-primary) !important;color:#ffffff !important;padding:10pt 0}
+      a{color:var(--color-primary) !important;text-decoration:none}
+      @page{margin:0.55in}
+    }
+    .fig{width:100%;height:auto;display:block;border-radius:var(--radius-lg);border:1px solid rgba(31,35,32,.1)}
+    .fig-cap{font-size:var(--text-xs);color:var(--color-text-muted);margin-top:.4rem}
+    .kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-4)}
+    .callout{border-left:4px solid var(--color-band);background:var(--color-band-soft);padding:var(--space-4) var(--space-5);border-radius:var(--radius-md);font-size:var(--text-sm);margin-top:var(--space-5)}
+    .num{white-space:nowrap}
+    .table td.r,.table th.r{text-align:right}
+    ul.plain{padding-left:1.2rem;font-size:var(--text-sm)} ul.plain li{margin:.3rem 0}
+    @media (max-width: 820px){.kpi-grid{grid-template-columns:1fr 1fr}}
+    @media print{.kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6pt}.fig{max-height:300pt;object-fit:contain}.figbox,.callout{page-break-inside:avoid}.pb{page-break-before:always}.adj-table th:nth-child(4),.adj-table td:nth-child(4){width:57%}}
+    .comps-table td,.adj-table td{font-size:var(--text-sm)} .comps-table th{white-space:normal}
+    @media print{.table th{white-space:normal}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">
+        <img src="assets/gm-logo.svg" alt="Grant-Murray Real Estate" />
+      </div>
+      <div class="topbar-actions">
+        <div class="pill">Prepared for Samuel Ham · JSA, Inc.</div>
+        <button class="btn-print no-print" type="button" onclick="window.print()">
+          <svg viewBox="0 0 24 24"><path d="M6 9V2h12v7h2a2 2 0 0 1 2 2v7h-4v4H6v-4H2v-7a2 2 0 0 1 2-2h2zm2-5v5h8V4H8zm8 14H8v3h8v-3zm2-2h2v-5H4v5h2v-2h12v2z"/></svg>
+          Print / Save as PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Broker Price Opinion · Net Lease Investment Sale · Fayetteville, NC · December 2, 2026</div>
+        <h1>Bojangles · 1901 Owen Dr</h1>
+        <img class="hero-photo" src="assets/exA.jpg" alt="Exhibit A aerial from the Fifth Amendment showing the Bojangles building and the former vacant building B at the corner of Owen Dr and Boone Trail Ext" />
+        <p class="lede">Investment-sale opinion for Bojangles Store #274, a corporate-operated restaurant on a 0.86-acre signalized hard corner of Owen Dr and Boone Trail Ext. The Fifth Amendment, signed 12/1/2026, gives the property a new 20-year term to 1/31/2047 at $138,000 a year with 10% increases every five years. It also adds the former 3073 Boone Trail Ext building pad to the premises, and the tenant has just finished a full remodel at its own cost. Value is based on cap rates from Bojangles corporate net-lease sales across the Southeast with similar new or extended terms.</p>
+        <div class="stats">
+          <div class="stat"><div class="stat-label">Broker price opinion</div><div class="stat-value">$2,400,000</div></div>
+          <div class="stat"><div class="stat-label">Value range</div><div class="stat-value">$2,300,000 – $2,510,000</div></div>
+          <div class="stat"><div class="stat-label">Concluded cap rate</div><div class="stat-value">5.75% on $138,000</div></div>
+          <div class="stat"><div class="stat-label">Recommended list price</div><div class="stat-value">$2,500,000 (5.52%)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Summary for the owner</h2>
+        <div class="card">
+          <ul class="plain">
+            <li><strong>The new lease is what drives the value.</strong> JSA bought the property in May 2023 for $1,626,000 with about 4.7 years left at $100,800, a 6.20% cap. The amendment adds 20 firm years and raises rent 37% to $138,000. Long corporate leases trade at much lower cap rates than short ones.</li>
+            <li><strong>Comps support 5.75%.</strong> Seven Bojangles corporate or near-corporate sales and listings adjust to 5.65%–5.96%, averaging 5.75%. The four closed sales alone average 5.76%.</li>
+            <li><strong>The best local comp is the most conservative.</strong> The corporate Bojangles at 4554 Raeford Rd, also with about 20 years left after a renovation, closed 2/25/2026 at $1,930,000, an implied 5.96% cap. The subject's 10% increases, larger building and stronger corner justify pricing a little better than that, but not much.</li>
+            <li><strong>Rent is sustainable.</strong> $138,000 equals about $36.69/SF, at or below the comps ($33.74–$44.00/SF) and below the $146,000 average Bojangles rent reported by The Boulder Group.</li>
+            <li><strong>Three items to confirm before listing:</strong> (1) that the 1992 base lease makes the tenant responsible for taxes, insurance and maintenance (NNN); (2) whether Bojangles holds a right of first refusal or first offer on a sale; and (3) that the $62,152 Lessor Payment was made on time, so the tenant has no rent offset.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Lease abstract</h2>
+        <div class="grid">
+          <div class="card table-wrap">
+            <table class="table">
+              <tr><th>Document</th><td>Fifth Amendment to Land &amp; Building Lease, Store #274, effective and fully signed 12/1/2026</td></tr>
+              <tr><th>Tenant</th><td>Bojangles Opco, LLC (corporate operator), Charlotte, NC</td></tr>
+              <tr><th>Landlord</th><td>JSA, Inc. (lease assigned by Venture Leasing on 5/8/2023)</td></tr>
+              <tr><th>Lease history</th><td>Original lease dated 1/17/1992; amended in 2011 (twice), 2021, 2022 and 2026</td></tr>
+              <tr><th>Firm term</th><td>2/1/2027 – 1/31/2047 (20 years). The current term was shortened to end 1/31/2027.</td></tr>
+              <tr><th>Options</th><td>Three 5-year renewal options; all prior options are voided</td></tr>
+              <tr><th>Increases</th><td>10% every five years, in the firm term and the options</td></tr>
+              <tr><th>Concessions</th><td>$16,800 rent credit covering December 2026 and January 2027 rent. Lessor Payment of $62,152 due within 10 days of signing; if it is not paid, the tenant may withhold rent until it is recovered.</td></tr>
+              <tr><th>Premises</th><td>Expanded to include the former vacant building area (Building B, 3073 Boone Trail Ext, 2,433 SF), which the landlord demolished. The landlord warrants and indemnifies the demolition work.</td></tr>
+              <tr><th>Tenant work</th><td>Full remodel at the tenant's cost, including removing two trees</td></tr>
+              <tr><th>Expense structure</th><td>Not stated in the amendment. This BPO assumes NNN (tenant pays taxes, insurance and maintenance); to be confirmed in the 1992 base lease.</td></tr>
+              <tr><th>Recording</th><td>A memorandum of lease is to be recorded</td></tr>
+            </table>
+          </div>
+          <div class="card table-wrap">
+            <h3>Rent schedule</h3>
+            <table class="table">
+              <tr><th>Period</th><th class="r">Annual</th><th class="r">Monthly</th></tr>
+              <tr><td>12/1/26 – 1/31/27</td><td class="r">$100,800</td><td class="r">Abated</td></tr>
+              <tr><td>2/1/27 – 1/31/32</td><td class="r">$138,000</td><td class="r">$11,500</td></tr>
+              <tr><td>2/1/32 – 1/31/37</td><td class="r">$151,800</td><td class="r">$12,650</td></tr>
+              <tr><td>2/1/37 – 1/31/42</td><td class="r">$166,980</td><td class="r">$13,915</td></tr>
+              <tr><td>2/1/42 – 1/31/47</td><td class="r">$183,678</td><td class="r">$15,307</td></tr>
+              <tr><td>Option 1 (2047–52)</td><td class="r">$202,046</td><td class="r">$16,837</td></tr>
+              <tr><td>Option 2 (2052–57)</td><td class="r">$222,250</td><td class="r">$18,521</td></tr>
+              <tr><td>Option 3 (2057–62)</td><td class="r">$244,475</td><td class="r">$20,373</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="figbox" style="margin-top:var(--space-6)">
+          <img class="fig" src="assets/rent.png" alt="Bar chart of base rent by five-year period, from $138,000 in 2027 to $244,475 in option 3, with the yield on $2.4M in each bar" />
+          <p class="fig-cap">On the $2.4M BPO, the yield grows from 5.75% in years 1–5 to 7.65% in years 16–20 without any change in rent terms.</p>
+        </div>
+        <p class="note">Source: Fifth Amendment to Land &amp; Building Lease (Store #274), signed 12/1/2026, including Exhibits A and B.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Subject property</h2>
+        <div class="grid">
+          <div class="card table-wrap">
+            <table class="table">
+              <tr><th>Address</th><td>1901 Owen Dr, Fayetteville, NC (hard corner of Owen Dr and Boone Trail Ext)</td></tr>
+              <tr><th>Parcel</th><td>PIN 0426-15-7231 · 0.86 acres · CC (Community Commercial) zoning · Bordeaux East Shopping Center area</td></tr>
+              <tr><th>Building</th><td>About 3,761 SF Bojangles restaurant with drive-thru, fully remodeled in 2026. County records still show 6,194 SF because they include the demolished 2,433 SF building.</td></tr>
+              <tr><th>Traffic</th><td>Owen Dr: about 40,000–41,500 vehicles per day at the intersection. Boone Trail Ext: about 8,200–8,500.</td></tr>
+              <tr><th>Neighbors</th><td>McDonald's next door at 1903 Owen Dr; Boone Trail Centre retail; Briarwood apartments. Cape Fear Valley Medical Center is about 0.4 mile away.</td></tr>
+              <tr><th>2026 county value</th><td>$1,123,046 (land $675,589), expected to fall once the demolition is picked up</td></tr>
+              <tr><th>Last sale</th><td>5/8/2023 to JSA, Inc., $1,626,000 (Book 11729, Page 0294)</td></tr>
+            </table>
+          </div>
+          <div class="figbox">
+            <img class="fig" src="assets/aerial.jpg" alt="Aerial view of the 0.86-acre subject parcel outlined in yellow at Owen Dr and Boone Trail Ext" />
+            <p class="fig-cap">Subject parcel outlined in yellow. The aerial predates the demolition of Building B (right of the restaurant).</p>
+          </div>
+        </div>
+        <p class="note">Sources: Cumberland County tax record and GIS; NCDOT Annual Average Daily Traffic stations (2022 counts); Esri World Imagery aerial; Exhibit A of the Fifth Amendment (hero image).</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Comparable Bojangles sales</h2>
+        <div class="card table-wrap">
+          <p style="margin-top:0">The comps were chosen for a corporate Bojangles tenant and a new or recently extended lease of about 13–20 years. Closed sales get the most weight. Pending and active listings are included because closed Bojangles cap rates are rarely published, and they are adjusted from asking to expected closing.</p>
+          <table class="table comps-table">
+            <tr><th>Comp</th><th>Status</th><th>Price</th><th>Cap rate</th><th>NOI</th><th>Term / tenant</th><th>Building</th><th>Comparability</th></tr>
+            <tr><td><strong>1. 4554 Raeford Rd, Fayetteville, NC</strong></td><td>Closed <span class="num">2/25/2026</span></td><td><span class="num">$1,930,000</span></td><td><span class="num">5.96%</span></td><td><span class="num">$115,000</span></td><td>About 20 yrs (to 12/31/2045), corporate, absolute NNN</td><td>2,614 SF, 1980, renovated · 0.67 ac</td><td><span class="pill">Primary</span> Same city, renovation-plus-extension deal; smaller bumps (6% in 2031, then 7.5%)</td></tr>
+            <tr><td><strong>2. 6547 Hwy 11 E, Piney Flats, TN</strong></td><td>Closed 2026</td><td><span class="num">$2,358,000</span></td><td><span class="num">6.00%</span></td><td><span class="num">$141,500</span></td><td>13 yrs after a 10-yr extension, Bojangles Opco</td><td>4,194 SF, 2014 · 1.37 ac</td><td><span class="pill">Primary</span> Corporate, closed; shorter term</td></tr>
+            <tr><td><strong>3. 940 Hyatt St, Gaffney, SC</strong></td><td>Closed <span class="num">8/28/2026</span></td><td>Not disclosed (ask <span class="num">$2,650,000</span>)</td><td><span class="num">5.66%</span> ask</td><td>About <span class="num">$150,000</span></td><td>15 yrs firm, Opco with parent guarantees, absolute NNN</td><td>3,681 SF, 2014 · 1.54 ac</td><td><span class="pill">Primary</span> Recent corporate closing; price not public</td></tr>
+            <tr><td><strong>4. 3076 Pelham Pkwy, Pelham, AL</strong></td><td>Closed</td><td>Not disclosed</td><td><span class="num">6.25%</span></td><td>n/a</td><td>About 20 yrs, franchisee</td><td>3,120 SF, 2016, renovated 2025</td><td><span class="pill">Primary</span> Matching term; franchisee credit</td></tr>
+            <tr><td>5. 2315 S Elm-Eugene St, Greensboro, NC</td><td>Under contract</td><td><span class="num">$2,395,000</span></td><td><span class="num">5.85%</span></td><td><span class="num">$140,000</span></td><td>New 15-yr extension, corporate, 10% every 5 yrs</td><td>3,266 SF, 1984, remodeled 2025 · 0.94 ac</td><td><span class="pill-outline">Secondary</span> Older store, remodel plus extension like the subject</td></tr>
+            <tr><td>6. 4799 W Irlo Bronson Hwy, Kissimmee, FL</td><td>Active</td><td><span class="num">$3,632,000</span></td><td><span class="num">5.30%</span></td><td><span class="num">$192,500</span></td><td>New 20-yr corporate, 10% every 5 yrs</td><td>2,575 SF, 2019, renovated 2025</td><td><span class="pill-outline">Secondary</span> Same lease shape; stronger Orlando market</td></tr>
+            <tr><td>7. 3551 Austin Peay Hwy, Memphis, TN</td><td>Active</td><td><span class="num">$1,965,000</span></td><td><span class="num">5.50%</span></td><td><span class="num">$108,024</span></td><td>About 16 yrs, corporate ground lease</td><td>2022 building</td><td><span class="pill-outline">Secondary</span> Ground lease; 10% every 5 yrs</td></tr>
+          </table>
+        </div>
+        <div class="figbox" style="margin-top:var(--space-6)">
+          <img class="fig" src="assets/compmap.jpg" alt="Map of the Southeast showing the subject in Fayetteville, NC and seven Bojangles comps in NC, TN, SC, AL and FL" />
+          <p class="fig-cap">S = subject. Numbers match the comp table. Comp 1 is about 2 miles from the subject.</p>
+        </div>
+        <p class="note">Sources: Comp 1: Cumberland County deed record (Book 12454, Page 0822; $3,860 revenue stamps) and the <a href="https://netleaseworld.com/deals/bojangles-fayetteville-nc-c28d0aa0">Net Lease World listing</a> for NOI and lease terms; the cap rate is implied by dividing listed NOI by the recorded price. Comp 2: <a href="https://berkeleycap.com/transactions">Berkeley Capital transactions</a> and <a href="https://www.loopnet.com/Listing/6547-Highway-11-E-Piney-Flats-TN/41535492/">LoopNet</a>. Comp 3: <a href="https://www.colliers.com/en/properties/bojangles-gaffney-sc/usa-940-hyatt-st-gaffney-south-carolina-29341-2641-usa/usa1171926">Colliers</a>. Comp 4: <a href="https://www.matthews.com/properties/stnl-bojangles-pelham-al">Matthews</a>. Comp 5: <a href="https://investcorecommercial.com/property/bojangles-corp/">Investcore Commercial</a>. Comp 6: <a href="https://www.loopnet.com/Listing/4799-W-Irlo-Bronson-Memorial-Hwy-Kissimmee-FL/40495035/">LoopNet</a>. Comp 7: <a href="https://www.loopnet.com/Listing/3551-Austin-Peay-Hwy-Memphis-TN/41598646/">LoopNet</a>. Map: Esri World Street Map.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Adjustment matrix</h2>
+        <div class="card table-wrap">
+          <p style="margin-top:0">Adjustments are in basis points (100 bps = 1.00%) and reflect the broker's professional judgment. A positive adjustment means the subject should trade at a higher cap rate (lower price) than the comp; a negative adjustment means a lower cap rate. Term adjustments follow the spread between term brackets in The Boulder Group's corporate QSR data, and the franchisee adjustment follows its corporate-versus-franchisee spread.</p>
+          <table class="table adj-table">
+            <tr><th>Comp property</th><th>Unadj. cap rate</th><th>Net adj. (bps)</th><th>What was adjusted</th><th>Adj. cap rate</th></tr>
+            <tr><td><strong>1. 4554 Raeford Rd, Fayetteville</strong></td><td>5.96%</td><td>0</td><td>Subject's stronger 10% increases (−10); market softer since the February sale as net-lease cap rates rose (+10); similar term, city and renovated older building (0)</td><td>5.96%</td></tr>
+            <tr><td><strong>2. Piney Flats, TN</strong></td><td>6.00%</td><td>−35</td><td>Subject's 20-year term versus 13 (−30); subject's larger metro and 40,000-car corner (−5); comp's newer 2014 building offset by subject's 2026 remodel (0)</td><td>5.65%</td></tr>
+            <tr><td><strong>3. Gaffney, SC</strong></td><td>5.66%</td><td>0</td><td>Asking cap; closing price not disclosed (+15); subject's 20-year term versus 15 (−20); comp has parent guarantees and the subject is Opco only (+10); subject's larger market (−5)</td><td>5.66%</td></tr>
+            <tr><td><strong>4. Pelham, AL</strong></td><td>6.25%</td><td>−50</td><td>Subject's corporate tenant versus a franchisee (−50); similar term and recently renovated building (0)</td><td>5.75%</td></tr>
+            <tr><td>5. Greensboro, NC (Elm-Eugene)</td><td>5.85%</td><td>0</td><td>Under contract at an asking-based price (+15); subject's 20-year term versus 15 (−20); comp's larger Greensboro market (+5); similar older store with a recent remodel and 10% increases (0)</td><td>5.85%</td></tr>
+            <tr><td>6. Kissimmee, FL</td><td>5.30%</td><td>+45</td><td>Active asking price (+20); comp's stronger Orlando tourist market (+15); comp's newer 2019 building (+10); same 20-year corporate lease with 10% increases (0)</td><td>5.75%</td></tr>
+            <tr><td>7. Memphis, TN</td><td>5.50%</td><td>+15</td><td>Active asking price (+20); comp is a ground lease, which buyers price tighter (+15); subject's 20-year term versus about 16 (−15); comp's newer 2022 building (+5); subject's stronger market (−10)</td><td>5.65%</td></tr>
+          </table>
+        </div>
+        <div class="figbox" style="margin-top:var(--space-6)">
+          <img class="fig" src="assets/comps.png" alt="Bar chart comparing unadjusted and adjusted cap rates for seven Bojangles comps against the concluded 5.75%" />
+        </div>
+        <div class="kpi-grid" style="margin-top:var(--space-6)">
+          <div class="stat"><div class="stat-label">Adjusted range</div><div class="stat-value">5.65% – 5.96%</div></div>
+          <div class="stat"><div class="stat-label">Average, all 7</div><div class="stat-value">5.75%</div></div>
+          <div class="stat"><div class="stat-label">Median, all 7</div><div class="stat-value">5.75%</div></div>
+          <div class="stat"><div class="stat-label">Closed sales avg.</div><div class="stat-value">5.76%</div></div>
+        </div>
+        <p class="note">Gaffney's NOI is estimated from its asking price and cap rate. Pelham's closing date and price were not published by the listing broker.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Reconciliation</h2>
+        <div class="two-col">
+          <div class="card">
+            <p style="margin-top:0">The adjusted comps average and median 5.75%, and the closed sales alone average 5.76%. A 5.75% cap on the $138,000 year-1 rent gives <strong>$2,400,000</strong>, or about $638/SF on the 3,761 SF building. That is within the $655–$754/SF average reported for Bojangles sales by Net Lease Advisor, and below it, which is reasonable for an older remodeled store.</p>
+            <p style="margin-top:.75rem">The range is set at 5.50%–6.00%, or $2,300,000–$2,510,000. The low end matches the Raeford Rd closing, and the high end matches the tighter Gaffney and Greensboro pricing.</p>
+            <p style="margin-top:.75rem">If the base lease leaves roof and structure with the landlord, buyers would likely add about 25 bps, giving a 6.00% cap and about $2,300,000.</p>
+          </div>
+          <div class="figbox">
+            <img class="fig" src="assets/sens.png" alt="Bar chart of subject value at cap rates from 5.25% to 6.25%" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Counter-evidence buyers will raise</h2>
+        <div class="card">
+          <ul class="plain">
+            <li><strong>The closest comp is the highest cap rate.</strong> 4554 Raeford Rd, the same city with a similar renovation-and-extension story, closed at an implied 5.96%. Applied directly, it would put the subject at about $2,315,000.</li>
+            <li><strong>The subject's own 2023 sale.</strong> JSA paid $1,626,000 at a 6.20% cap. Buyers may anchor to it, but that price reflected less than five years of term. The 20-year extension and higher rent account for the difference.</li>
+            <li><strong>Short-term corporate deals trade much higher.</strong> FCPT bought a corporate Bojangles in Tennessee with about six years left for $2.2M at 7.1% in August 2025 (<a href="https://www.businesswire.com/news/home/20250822767411/en/FCPT-Announces-Acquisition-of-a-Bojangles-Property-for-$2.2-Million">Business Wire</a>). The subject avoids this only because of the new term.</li>
+            <li><strong>Broad Bojangles pricing is higher than 5.75%.</strong> Ten active Bojangles listings had a median asking cap rate of 6.28% (<a href="https://netleaseworld.com/nnn-properties/tenant/bojangles">Net Lease World</a>), although that mix includes franchisee and shorter-term deals.</li>
+            <li><strong>Rising cap rates.</strong> The overall net lease asking cap rate rose 10 bps to 6.92% in Q3 2026, the highest in more than a decade (<a href="https://www.bouldergroup.com/media/pdf/2026-Q3-Net-Lease-Research-Report.pdf">The Boulder Group</a>).</li>
+            <li><strong>Opco credit with no separate parent guarantee in the amendment.</strong> The Gaffney and Greensboro W Gate City comps had guarantees from parent entities. Buyers will check what guarantee, if any, appears in the base lease.</li>
+            <li><strong>Supporting the other way.</strong> 3737 W Gate City Blvd in Greensboro sold for $2,325,000 at 5.65% with only about 8 years left (<a href="https://nnninvestmentgroup.com/property/bojangles/">NNN Investment Group</a>), and a brand-new corporate Bojangles at 859 W Broad St in St. Pauls sold 5/14/2026 for $2,650,000 (<a href="https://www.zillow.com/homedetails/859-W-Broad-St-Saint-Pauls-NC-28384/78346276_zpid/">Zillow public record</a>), about $980/SF.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Market data</h2>
+        <div class="two-col">
+          <div class="figbox">
+            <img class="fig" src="assets/boulder.png" alt="Bar chart of national corporate and franchisee QSR asking cap rates by term remaining" />
+          </div>
+          <div class="card table-wrap">
+            <table class="table">
+              <tr><th>Benchmark</th><th class="r">Value</th></tr>
+              <tr><td>Corporate QSR, all terms (asking)</td><td class="r">5.90%</td></tr>
+              <tr><td>Franchisee QSR, all terms (asking)</td><td class="r">6.87%</td></tr>
+              <tr><td>Corporate QSR, 20+ years</td><td class="r">5.00%</td></tr>
+              <tr><td>Corporate QSR, 15–19 years</td><td class="r">5.55%</td></tr>
+              <tr><td>All net lease, Q3 2026</td><td class="r">6.92%</td></tr>
+              <tr><td>Bojangles, 15-year term</td><td class="r">5.80% – 6.10%</td></tr>
+              <tr><td>Bojangles average rent</td><td class="r">$146,000</td></tr>
+              <tr><td>Bojangles average sale price</td><td class="r">$2,487,289</td></tr>
+              <tr><td>Bojangles average $/SF</td><td class="r">$655 – $754</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="callout">The national 5.00% benchmark for 20+ year corporate QSR leases is an asking figure that is heavily weighted toward new-construction brands. Actual Bojangles closings with similar terms have cleared closer to 5.65%–6.00%, so the comps get more weight than the national medians.</div>
+        <p class="note">Sources: <a href="https://www.bouldergroup.com/media/pdf/2026-Q3-Net-Lease-Research-Report.pdf">The Boulder Group, Net Lease Research Report Q3 2026</a>; <a href="https://www.slideshare.net/slideshow/net-lease-tenant-profiles-report-by-the-boulder-group/281966738">The Boulder Group tenant profiles</a> (15-year Bojangles cap range and average rent); <a href="https://netleaseadvisor.com/tenant/bojangles/">Net Lease Advisor</a> (average price and $/SF). Bojangles had 825 restaurants at the end of 2024, 266 of them company-operated (<a href="https://www.qsrmagazine.com/story/bojangles-largest-franchisee-bought-by-investment-firm/">QSR Magazine</a>).</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Considerations for a sale</h2>
+        <div class="card table-wrap">
+          <table class="table">
+            <tr><th>Item</th><th>Why it matters</th><th>Action</th></tr>
+            <tr><td>Expense structure</td><td>The amendment does not restate who pays taxes, insurance, roof and structure. Buyers pay the most for absolute NNN.</td><td>Pull the 1992 lease and the 2011–2022 amendments; summarize landlord obligations in the offering memorandum.</td></tr>
+            <tr><td>Right of first refusal</td><td>A tenant ROFR or ROFO would require offering Bojangles the deal first and can slow marketing.</td><td>Check the base lease; if one exists, plan the notice timeline up front.</td></tr>
+            <tr><td>Lessor Payment ($62,152)</td><td>If it was not paid within 10 days, the tenant can withhold rent until it is recovered, which a buyer would treat as a price credit.</td><td>Keep proof of payment and confirm it in the tenant estoppel.</td></tr>
+            <tr><td>Rent start</td><td>December 2026 and January 2027 rent is covered by the $16,800 credit. Full rent of $11,500 a month starts 2/1/2027.</td><td>Target closing on or after 2/1/2027, or credit the buyer for any abated period.</td></tr>
+            <tr><td>Demolition warranty</td><td>The landlord's warranty and indemnity on the Building B demolition stays with the landlord under the amendment.</td><td>Have counsel decide whether it passes to the buyer or survives with JSA after closing.</td></tr>
+            <tr><td>Memorandum of lease</td><td>Buyers and lenders expect the extension to appear in the public record.</td><td>Confirm the memorandum is recorded before marketing.</td></tr>
+            <tr><td>Tax value</td><td>The county still carries the demolished building, so the assessment is overstated.</td><td>Request a correction to reduce the tax cost passed through to the tenant.</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Recommended pricing and sale terms</h2>
+        <div class="card">
+          <div class="terms-grid">
+            <div class="stat"><div class="stat-label">Recommended list price</div><div class="stat-value">$2,500,000</div></div>
+            <div class="stat"><div class="stat-label">Cap rate at list</div><div class="stat-value">5.52%</div></div>
+            <div class="stat"><div class="stat-label">Expected sale range</div><div class="stat-value">$2.35M – $2.45M</div></div>
+            <div class="stat"><div class="stat-label">Target buyer</div><div class="stat-value">1031 / net lease</div></div>
+            <div class="stat"><div class="stat-label">Target closing</div><div class="stat-value">On or after 2/1/2027</div></div>
+            <div class="stat"><div class="stat-label">Due diligence</div><div class="stat-value">30 days + estoppel</div></div>
+          </div>
+          <p class="note">Listing at 5.52% leaves room to negotiate toward the 5.75% BPO and matches the asking pricing of comparable corporate Bojangles listings. Marketing should go to national net lease brokers and 1031 exchange buyers, with an offering memorandum covering the lease abstract, rent schedule, remodel and the Owen Dr traffic counts. Commission and listing term to be set in a separate listing agreement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="container">
+        <h2>Limitations</h2>
+        <div class="disclaimer" style="margin-top:0">This Broker Price Opinion was prepared by Patrick Murray, CCIM, SIOR, of Grant-Murray Real Estate, LLC for the owner's use in making listing and sale decisions. It is not an appraisal and does not constitute a certified valuation under USPAP. Cap rate adjustments reflect the broker's professional judgment, based on published listings and closings, county public records, The Boulder Group and other market sources cited, as of December 2, 2026. Several comp cap rates are asking or broker-reported figures that were not independently verified. The analysis assumes a net lease with the tenant responsible for operating costs, which must be confirmed against the base lease. The property was not inspected for environmental, structural or code conditions. All figures are subject to verification, changing market conditions and buyer due diligence.</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container two-col">
+        <div class="card">
+          <h3>Prepared by</h3>
+          <p><strong>Patrick Murray, CCIM, SIOR</strong><br/>Principal / Broker in Charge<br/>Grant-Murray Real Estate, LLC</p>
+          <p style="margin-top:.75rem">150 N. McPherson Church Rd<br/>Fayetteville, NC 28303</p>
+          <p style="margin-top:.75rem">O: 910.829.1617<br/>patrick@grantmurrayre.com</p>
+        </div>
+        <div class="card">
+          <h3>Prepared for</h3>
+          <p><strong>Samuel Ham, President</strong><br/>JSA, Inc.<br/>5683 Colchester Road<br/>Fairfax, VA 22030</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <img class="footer-logo" src="assets/gm-logo.svg" alt="Grant-Murray Real Estate" />
+      <div>Broker Price Opinion, December 2, 2026.<br/>Grant-Murray Real Estate, LLC · CCIM · SIOR</div>
+    </div>
+  </footer>
+</body>
+</html>
