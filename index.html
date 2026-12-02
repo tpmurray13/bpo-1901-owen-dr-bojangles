@@ -115,7 +115,7 @@
     @media (max-width: 820px){.kpi-grid{grid-template-columns:1fr 1fr}}
     @media print{.kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6pt}.fig{max-height:300pt;object-fit:contain}.figbox,.callout{page-break-inside:avoid}.pb{page-break-before:always}.adj-table th:nth-child(4),.adj-table td:nth-child(4){width:57%}}
     .comps-table td,.adj-table td{font-size:var(--text-sm)} .comps-table th{white-space:normal}
-    @media print{.table th{white-space:normal}}
+    @media print{.table th{white-space:normal}.terms-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:6pt}.terms-grid .stat-value{font-size:11pt}.prep{grid-template-columns:1fr 1fr !important;page-break-inside:avoid}.comps-table.onmkt th:nth-child(1),.comps-table.onmkt td:nth-child(1){width:16%}.comps-table.onmkt th:nth-child(2),.comps-table.onmkt td:nth-child(2){width:11%}.comps-table.onmkt th:nth-child(3),.comps-table.onmkt td:nth-child(3){width:7%}.comps-table.onmkt th:nth-child(4),.comps-table.onmkt td:nth-child(4){width:10%}.comps-table.onmkt th:nth-child(5),.comps-table.onmkt td:nth-child(5){width:11%}.comps-table.onmkt th:nth-child(6),.comps-table.onmkt td:nth-child(6){width:15%}.comps-table.onmkt th:nth-child(7),.comps-table.onmkt td:nth-child(7){width:11%}.comps-table.onmkt th:nth-child(8),.comps-table.onmkt td:nth-child(8){width:19%}}
   </style>
 </head>
 <body>
@@ -345,6 +345,33 @@
       </div>
     </section>
 
+    <section>
+      <div class="container">
+        <h2>Bojangles currently for sale in the region</h2>
+        <div class="card table-wrap">
+          <p style="margin-top:0">These are the active Bojangles listings found in North Carolina, South Carolina and Georgia as of December 2, 2026. They are the subject's direct competition for buyers. All figures are asking prices, not closings.</p>
+          <table class="table comps-table onmkt">
+            <tr><th>Location</th><th>Asking price</th><th>Cap rate</th><th>NOI</th><th>Term left</th><th>Tenant / guarantor</th><th>Building</th><th>Notes</th></tr>
+            <tr><td><strong>Raleigh, NC</strong></td><td><span class="num">$2,650,000</span></td><td><span class="num">5.50%</span></td><td><span class="num">$145,750</span></td><td>About 10 yrs</td><td>Corporate, NNN</td><td>n/a</td><td>Limited public detail</td></tr>
+            <tr><td><strong>1644 N Hwy 17, Mt. Pleasant, SC</strong></td><td><span class="num">$4,363,000</span></td><td><span class="num">5.50%</span></td><td><span class="num">$239,987</span></td><td>8.2 yrs (2/2035)</td><td>Bojangles' Restaurants, Inc., absolute NNN</td><td>3,714 SF, 2010</td><td>Listed 11/23/2026; 1.25% annual bumps; tenant has a 30-day right to match</td></tr>
+            <tr><td><strong>208 Harrison Bridge Rd, Simpsonville, SC</strong></td><td><span class="num">$2,850,086</span></td><td><span class="num">5.75%</span></td><td><span class="num">$163,880</span></td><td>New 15 yrs</td><td>Corporate, absolute NNN</td><td>3,808 SF, 2015</td><td>About 155 days on market</td></tr>
+            <tr><td><strong>10207 S Main St, Archdale, NC</strong></td><td><span class="num">$2,411,309</span></td><td><span class="num">6.00%</span></td><td><span class="num">$144,678</span></td><td>2.6 yrs (7/2029)</td><td>Corporate</td><td>3,617 SF, 2004 / 2024</td><td>Listed 9/22/2026; percentage rent over 7% of sales</td></tr>
+            <tr><td><strong>2423 Broad River Rd, Columbia, SC</strong></td><td><span class="num">$2,549,089</span></td><td><span class="num">6.15%</span></td><td><span class="num">$156,769</span></td><td>5.8 yrs (9/2032)</td><td>Corporate, absolute NNN</td><td>4,236 SF, 2007 / 2023</td><td>Listed 5/18/2026; an earlier listing asked 5.50%</td></tr>
+            <tr><td>627 W Main St, Williamston, SC</td><td><span class="num">$2,585,500</span></td><td><span class="num">6.25%</span></td><td><span class="num">$161,594</span></td><td>16-yr primary term</td><td>Franchisee (BOJ of WNC)</td><td>2,439 SF, 2023</td><td>Listed 8/19/2026; 7% bumps every 5 yrs</td></tr>
+            <tr><td>300 Virginia Pkwy, Waynesboro, GA</td><td><span class="num">$2,723,698</span></td><td><span class="num">6.30%</span></td><td><span class="num">$171,593</span></td><td>13+ yrs</td><td>Franchisee, absolute NNN</td><td>2,900 SF, 2024</td><td>Listed 4/16/2026</td></tr>
+            <tr><td>3360 Wrightsboro Rd, Augusta, GA</td><td><span class="num">$3,398,000</span></td><td><span class="num">6.75%</span></td><td><span class="num">$229,368</span></td><td>8+ yrs</td><td>Franchisee, absolute NNN</td><td>4,623 SF, 2014</td><td>Listed 7/30/2026</td></tr>
+            <tr><td>2644 Columbia Hwy N, Aiken, SC</td><td><span class="num">$2,350,400</span></td><td><span class="num">7.00%</span></td><td><span class="num">$164,528</span></td><td>5.1 yrs (12/2031)</td><td>Franchisee, absolute NNN</td><td>3,808 SF</td><td>Listed 11/30/2026</td></tr>
+            <tr><td>1125 S 4th St, Hartsville, SC</td><td><span class="num">$2,628,840</span></td><td><span class="num">7.00%</span></td><td><span class="num">$184,019</span></td><td>8.6 yrs</td><td>Franchisee, absolute NNN</td><td>3,160 SF, 2020</td><td>Franchisee with about 18 units</td></tr>
+          </table>
+        </div>
+        <div class="figbox" style="margin-top:var(--space-6)">
+          <img class="fig" src="assets/onmkt.png" alt="Scatter chart of asking cap rate versus years remaining for ten Bojangles listings in NC, SC and GA, with the subject at 20.2 years" />
+        </div>
+        <div class="callout"><strong>What this means for the subject.</strong> Corporate Bojangles in the region are asking 5.50%–6.15%, and franchisee deals 6.25%–7.00%. No other corporate Bojangles on the market in the Carolinas or Georgia has close to 20 years of term. The nearest is Simpsonville, a new 15-year corporate lease asking 5.75%, which has been on the market about five months. That supports listing at 5.52% to lead with the longer term, while expecting to trade near the 5.75% BPO.</div>
+        <p class="note">Bold rows are corporate. The 2315 S Elm-Eugene St (Greensboro) corporate listing is under contract and appears in the comp set. The 4554 Raeford Rd (Fayetteville) listing still shows online at 5.75% but closed in February 2026, so it is treated as a closed comp. Sources: <a href="https://netleaseworld.com/deals/bojangles-raleigh-nc-5bbadb67">Net Lease World (Raleigh)</a>; <a href="https://buynnnproperties.com/property/bojangles-mount-pleasant-sc/">NNN Deal Finder (Mt. Pleasant)</a> and <a href="https://www.loopnet.com/Listing/1644-N-Us-17-Hwy-Mount-Pleasant-SC/43343018/">LoopNet</a>; <a href="https://www.crexi.com/properties/2091683/south-carolina-corporate-bojangles">Crexi (Simpsonville)</a> and <a href="https://realmo.com/listing/208-harrison-bridge-rd-simpsonville-sc-29680/11909938">Realmo</a>; <a href="https://www.loopnet.com/Listing/10207-S-Main-St-Archdale-NC/42292158/">LoopNet (Archdale)</a>; <a href="https://www.loopnet.com/Listing/2423-Broad-River-Rd-Columbia-SC/40565027/">LoopNet (Columbia)</a> and <a href="https://www.net-trade.com/sale/-broad_river_road-columbia/QFVY3T8/srchdet">Net-Trade</a>; <a href="https://www.loopnet.com/Listing/627-W-Main-St-Williamston-SC/41813904/">LoopNet (Williamston)</a>; <a href="https://www.loopnet.com/Listing/300-Virginia-Pky-Waynesboro-GA/41790645/">LoopNet (Waynesboro)</a>; <a href="https://www.loopnet.com/Listing/3360-Wrightsboro-Rd-Augusta-GA/41494060/">LoopNet (Augusta)</a>; <a href="https://www.loopnet.com/Listing/2644-Columbia-Hwy-N-Aiken-SC/43396131/">LoopNet (Aiken)</a>; <a href="https://netleaseworld.com/deals/bojangles-hartsville-sc-42c79d1c">Net Lease World (Hartsville)</a> and the <a href="https://cms.matthews.com/wp-content/uploads/2024/07/Bojangles-Hartsville-SC-OM-1.pdf">Matthews offering memorandum</a>. Listing status can change daily and was not confirmed with each listing broker.</p>
+      </div>
+    </section>
+
     <section class="alt">
       <div class="container">
         <h2>Considerations for a sale</h2>
@@ -363,19 +390,31 @@
       </div>
     </section>
 
-    <section>
+    <section class="pb">
       <div class="container">
-        <h2>Recommended pricing and sale terms</h2>
+        <h2>Proposed listing terms</h2>
         <div class="card">
           <div class="terms-grid">
-            <div class="stat"><div class="stat-label">Recommended list price</div><div class="stat-value">$2,500,000</div></div>
-            <div class="stat"><div class="stat-label">Cap rate at list</div><div class="stat-value">5.52%</div></div>
+            <div class="stat"><div class="stat-label">Listing type</div><div class="stat-value">Exclusive right to sell</div></div>
+            <div class="stat"><div class="stat-label">Recommended list price</div><div class="stat-value">$2,500,000 (5.52%)</div></div>
+            <div class="stat"><div class="stat-label">Term</div><div class="stat-value">12 months, through 12/2/2027</div></div>
+            <div class="stat"><div class="stat-label">Commission, co-brokered</div><div class="stat-value">6%</div></div>
+            <div class="stat"><div class="stat-label">Commission, no other broker</div><div class="stat-value">4%</div></div>
+            <div class="stat"><div class="stat-label">Marketing expense to owner</div><div class="stat-value">$0</div></div>
             <div class="stat"><div class="stat-label">Expected sale range</div><div class="stat-value">$2.35M – $2.45M</div></div>
-            <div class="stat"><div class="stat-label">Target buyer</div><div class="stat-value">1031 / net lease</div></div>
             <div class="stat"><div class="stat-label">Target closing</div><div class="stat-value">On or after 2/1/2027</div></div>
             <div class="stat"><div class="stat-label">Due diligence</div><div class="stat-value">30 days + estoppel</div></div>
           </div>
-          <p class="note">Listing at 5.52% leaves room to negotiate toward the 5.75% BPO and matches the asking pricing of comparable corporate Bojangles listings. Marketing should go to national net lease brokers and 1031 exchange buyers, with an offering memorandum covering the lease abstract, rent schedule, remodel and the Owen Dr traffic counts. Commission and listing term to be set in a separate listing agreement.</p>
+          <div class="table-wrap" style="margin-top:var(--space-5)">
+            <table class="table">
+              <tr><th>Estimated proceeds</th><th class="r">At list $2,500,000</th><th class="r">At BPO $2,400,000</th></tr>
+              <tr><td>Commission at 6% (co-brokered)</td><td class="r">$150,000</td><td class="r">$144,000</td></tr>
+              <tr><td>Commission at 4% (no other broker)</td><td class="r">$100,000</td><td class="r">$96,000</td></tr>
+              <tr><td>NC excise tax ($2 per $1,000) plus legal fees (est.)</td><td class="r">$7,500</td><td class="r">$7,300</td></tr>
+              <tr><th>Net to owner, 6% / 4%</th><th class="r">$2,342,500 / $2,392,500</th><th class="r">$2,248,700 / $2,296,700</th></tr>
+            </table>
+          </div>
+          <p class="note">Listing at 5.52% leaves room to negotiate toward the 5.75% BPO and matches the asking pricing of comparable corporate Bojangles listings. Marketing will target national net lease brokers and 1031 exchange buyers, with an offering memorandum covering the lease abstract, rent schedule, remodel and the Owen Dr traffic counts. Grant-Murray Real Estate also receives 25% of any option fees or forfeited earnest money. Net figures are before loan payoff, prorations, any rent credit to the buyer and the owner's tax obligations.</p>
         </div>
       </div>
     </section>
@@ -388,7 +427,7 @@
     </section>
 
     <section>
-      <div class="container two-col">
+      <div class="container two-col prep">
         <div class="card">
           <h3>Prepared by</h3>
           <p><strong>Patrick Murray, CCIM, SIOR</strong><br/>Principal / Broker in Charge<br/>Grant-Murray Real Estate, LLC</p>
